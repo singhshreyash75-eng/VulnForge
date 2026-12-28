@@ -1,0 +1,47 @@
+name: rate_limit_api
+
+services:
+  rate-limit-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    environment:
+      LAB_MODE: ${LAB_MODE:-patched}
+
+    ports:
+      - "127.0.0.1:18082:8000"
+
+    networks:
+      - rate_limit_lab_internal
+
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=2).read()",
+        ]
+      interval: 10s
+      timeout: 3s
+      retries: 3
+      start_period: 5s
+
+    restart: "no"
+
+    security_opt:
+      - no-new-privileges:true
+
+    cap_drop:
+      - ALL
+
+    pids_limit: 64
+
+    mem_limit: 256m
+
+    cpus: 1.0
+
+networks:
+  rate_limit_lab_internal:
+    driver: bridge
