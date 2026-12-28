@@ -33,3 +33,4 @@ services:
 networks:
   rate_limit_lab_internal:
     driver: bridge
+    internal: true
