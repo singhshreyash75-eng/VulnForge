@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "total_files": 1,
+  "total_bytes": 76798417,
+  "unique_content_hashes": 1,
+  "duplicate_files": 0,
+  "extension_distribution": {
+    ".zip": 1
+  },
+  "files": [
+    {
+      "path": "2017-10-01-juliet-test-suite-for-java-v1-3.zip",
+      "size_bytes": 76798417,
+      "extension": ".zip",
+      "sha256": "d985f4177c2bcd7b03455a05c1c8f2e755f55c9eb250accd052f05f877347e60"
+    }
+  ]
+}
