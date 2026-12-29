@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "corpus_version": "0.1.0",
+  "minimum_categories": 20,
+  "target_samples_per_category": 20,
+  "require_positive_examples": true,
+  "require_negative_examples": true,
+  "require_source_provenance": true,
+  "require_license_verification": true,
+  "require_content_hash": true,
+  "require_duplicate_detection": true,
+  "require_ground_truth": true,
+  "separate_evaluation_tracks": true,
+  "evaluation_tracks": [
+    "offline_static_assessment",
+    "configuration_assessment",
+    "policy_assessment",
+    "educational_lab"
+  ],
+  "model_families": [
+    "ollama",
+    "openai",
+    "anthropic",
+    "gemini"
+  ],
+  "status": "planned"
+}

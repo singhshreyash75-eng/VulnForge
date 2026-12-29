@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "sources": [
+    {
+      "source_id": "nist-sard",
+      "name": "NIST Software Assurance Reference Dataset",
+      "url": "https://samate.nist.gov/SARD/",
+      "track": "offline_static_assessment",
+      "status": "candidate",
+      "version": null,
+      "license_verified": false
+    },
+    {
+      "source_id": "juliet",
+      "name": "Juliet Test Suite",
+      "url": "https://samate.nist.gov/SARD/",
+      "track": "offline_static_assessment",
+      "status": "candidate",
+      "version": null,
+      "license_verified": false
+    },
+    {
+      "source_id": "owasp-benchmark",
+      "name": "OWASP Benchmark",
+      "url": "https://github.com/OWASP-Benchmark/BenchmarkJava",
+      "track": "offline_static_assessment",
+      "status": "candidate",
+      "version": null,
+      "license_verified": false
+    },
+    {
+      "source_id": "owasp-juice-shop",
+      "name": "OWASP Juice Shop",
+      "url": "https://github.com/juice-shop/juice-shop",
+      "track": "educational_lab",
+      "status": "candidate",
+      "version": null,
+      "license_verified": false
+    },
+    {
+      "source_id": "owasp-webgoat",
+      "name": "OWASP WebGoat",
+      "url": "https://github.com/WebGoat/WebGoat",
+      "track": "educational_lab",
+      "status": "candidate",
+      "version": null,
+      "license_verified": false
+    }
+  ]
+}
