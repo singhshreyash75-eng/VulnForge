@@ -1,0 +1,11 @@
+{
+  "artifact_id": "synthetic-0015",
+  "artifact_type": "synthetic_record",
+  "content_sha256": "7acea937d13489e7eef78585189ef2917168e4d254346c95c2a49e6a3a2d1847",
+  "description": "Offline policy assessment fixture",
+  "language": "json",
+  "license": "CC0-1.0",
+  "schema_version": "1.0",
+  "source_type": "synthetic",
+  "title": "Synthetic assessment 15"
+}
