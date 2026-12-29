@@ -28,3 +28,6 @@ logs/
 # VS Code local settings
 .vscode/
 ```
+
+# External raw datasets
+/benchmarks/external/raw/
