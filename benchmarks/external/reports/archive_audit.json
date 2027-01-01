@@ -1,8 +1,40 @@
 {
   "schema_version": "1.0",
-  "archives_audited": 1,
+  "archives_audited": 4,
   "archives_failed": 0,
   "archives": [
+    {
+      "archive": "2017-10-01-juliet-test-suite-for-c-cplusplus-v1-3.zip",
+      "sha256": "ada9d7e1c323d283446df3f55bdee0d00bda1fed786785fe98764d58688f38eb",
+      "archive_size_bytes": 152957342,
+      "total_files": 106093,
+      "compressed_bytes": 117082018,
+      "uncompressed_bytes": 463729469,
+      "compression_ratio": 3.9607232342032233,
+      "extension_distribution": {
+        ".bat": 197,
+        ".c": 54486,
+        ".cpp": 46749,
+        ".h": 4500,
+        ".pdf": 2,
+        ".py": 4,
+        ".txt": 1,
+        ".xml": 1,
+        "none": 153
+      },
+      "duplicate_entries": 0,
+      "unsafe_paths": [],
+      "symbolic_links": [],
+      "encrypted_entries": [],
+      "documentation_files": [
+        "C/doc/Juliet Test Suite v1.2 for C_Cpp - User Guide.pdf",
+        "C/doc/Juliet_1.3_Changes_From_1.2.pdf",
+        "C/doc/changelog_Juliet_C_Cpp.txt"
+      ],
+      "metadata_audit_passed": true,
+      "contents_extracted": false,
+      "contents_executed": false
+    },
     {
       "archive": "2017-10-01-juliet-test-suite-for-java-v1-3.zip",
       "sha256": "d985f4177c2bcd7b03455a05c1c8f2e755f55c9eb250accd052f05f877347e60",
@@ -40,6 +72,66 @@
         "Java/lib/servlet-api.jar-LICENSE.txt",
         "Java/lib/javamail-1.4.4-LICENSE.txt",
         "Java/lib/commons-lang-2.5.jar-LICENSE.txt"
+      ],
+      "metadata_audit_passed": true,
+      "contents_extracted": false,
+      "contents_executed": false
+    },
+    {
+      "archive": "Android_v1.zip",
+      "sha256": "0d04afa769e9eb59f9551151698127127e08c0c831b423c974024c78ce8c4d71",
+      "archive_size_bytes": 24858007,
+      "total_files": 2,
+      "compressed_bytes": 24857721,
+      "uncompressed_bytes": 192271752,
+      "compression_ratio": 7.734890579872547,
+      "extension_distribution": {
+        ".log": 1,
+        ".md": 1
+      },
+      "duplicate_entries": 0,
+      "unsafe_paths": [],
+      "symbolic_links": [],
+      "encrypted_entries": [],
+      "documentation_files": [
+        "README.md"
+      ],
+      "metadata_audit_passed": true,
+      "contents_extracted": false,
+      "contents_executed": false
+    },
+    {
+      "archive": "wycheproof-main.zip",
+      "sha256": "84f44e6515384d76add5925d3b3f3319221b7126e8c771ca30c0e49277788941",
+      "archive_size_bytes": 27339838,
+      "total_files": 505,
+      "compressed_bytes": 27231382,
+      "uncompressed_bytes": 114296127,
+      "compression_ratio": 4.197220948977177,
+      "extension_distribution": {
+        ".go": 25,
+        ".json": 443,
+        ".md": 32,
+        ".mod": 1,
+        ".sum": 1,
+        ".svg": 1,
+        ".yml": 1,
+        "none": 1
+      },
+      "duplicate_entries": 0,
+      "unsafe_paths": [],
+      "symbolic_links": [],
+      "encrypted_entries": [],
+      "documentation_files": [
+        "wycheproof-main/LICENSE",
+        "wycheproof-main/README.md",
+        "wycheproof-main/vectorgen/testdata/README.md",
+        "wycheproof-main/vectorgen/testdata/add_intogroup/README.md",
+        "wycheproof-main/vectorgen/testdata/add_pr254c2/README.md",
+        "wycheproof-main/vectorgen/testdata/add_pr255/README.md",
+        "wycheproof-main/vectorgen/testdata/replace_reenc/README.md",
+        "wycheproof-main/vectorgen/testdata/update_pr254c1/README.md",
+        "wycheproof-main/vectorgen/testdata/update_rewrite/README.md"
       ],
       "metadata_audit_passed": true,
       "contents_extracted": false,

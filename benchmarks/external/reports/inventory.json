@@ -1,18 +1,96 @@
 {
   "schema_version": "1.0",
-  "total_files": 1,
-  "total_bytes": 76798417,
-  "unique_content_hashes": 1,
+  "total_files": 13,
+  "total_bytes": 293178826,
+  "unique_content_hashes": 13,
   "duplicate_files": 0,
   "extension_distribution": {
-    ".zip": 1
+    "none": 1,
+    ".zip": 4,
+    ".pdf": 3,
+    ".json": 2,
+    ".txt": 1,
+    ".jsonl": 1,
+    ".bz2": 1
   },
   "files": [
+    {
+      "path": ".DS_Store",
+      "size_bytes": 8196,
+      "extension": "none",
+      "sha256": "57ad68058206b22f87c4daa93486c6ebc164aa20ad75c24d355329442da006d3"
+    },
+    {
+      "path": "2017-10-01-juliet-test-suite-for-c-cplusplus-v1-3.zip",
+      "size_bytes": 152957342,
+      "extension": ".zip",
+      "sha256": "ada9d7e1c323d283446df3f55bdee0d00bda1fed786785fe98764d58688f38eb"
+    },
     {
       "path": "2017-10-01-juliet-test-suite-for-java-v1-3.zip",
       "size_bytes": 76798417,
       "extension": ".zip",
       "sha256": "d985f4177c2bcd7b03455a05c1c8f2e755f55c9eb250accd052f05f877347e60"
+    },
+    {
+      "path": "AISVS-1.0.pdf",
+      "size_bytes": 944871,
+      "extension": ".pdf",
+      "sha256": "ff15584843a53d4fd2b52940c98cb15f9ebe1340151d90d54bb74db9cf8468f6"
+    },
+    {
+      "path": "Android_v1.zip",
+      "size_bytes": 24858007,
+      "extension": ".zip",
+      "sha256": "0d04afa769e9eb59f9551151698127127e08c0c831b423c974024c78ce8c4d71"
+    },
+    {
+      "path": "OWASP_Application_Security_Verification_Standard_5.0.0_en.cdx.json",
+      "size_bytes": 151621,
+      "extension": ".json",
+      "sha256": "e845f3cba63a6fcfdb110b4e4cd8d7a8fb7a1abbed77387197381d2a0d892cf9"
+    },
+    {
+      "path": "OWASP_MASVS.cdx.json",
+      "size_bytes": 28264,
+      "extension": ".json",
+      "sha256": "abedfcdf6cbd38ffa30a2ae6fc9f98ad7cddff59f0ad35932117559a2a27e0ae"
+    },
+    {
+      "path": "juliet-docs/Juliet Test Suite v1.2 for Java - User Guide.pdf",
+      "size_bytes": 821774,
+      "extension": ".pdf",
+      "sha256": "2fddab3694f5063e1618464de2a602363f651eb1b028e7daedee1eafe67480ad"
+    },
+    {
+      "path": "juliet-docs/Juliet_1.3_Changes_From_1.2_for_java.pdf",
+      "size_bytes": 176647,
+      "extension": ".pdf",
+      "sha256": "7baaf4daa3ef396c4c8fb300eb1f878108d8c98a729f68307a631ed1b8c10794"
+    },
+    {
+      "path": "juliet-docs/changelog_Juliet_Java.txt",
+      "size_bytes": 1182,
+      "extension": ".txt",
+      "sha256": "61d54f72e20433fba38f1016f7a145ce7fdf77839e83156fed429d820dab21f4"
+    },
+    {
+      "path": "multiple.intoto.jsonl",
+      "size_bytes": 24183,
+      "extension": ".jsonl",
+      "sha256": "48d23800c75ae60d68e6e081f1f91203253417e30c11b161766be1ccf9ac5dd6"
+    },
+    {
+      "path": "scap-security-guide-0.1.83.tar.bz2",
+      "size_bytes": 9068484,
+      "extension": ".bz2",
+      "sha256": "dadb70d09512710c577fc66a4b5cf4c3634e11832670f2145014030787824df7"
+    },
+    {
+      "path": "wycheproof-main.zip",
+      "size_bytes": 27339838,
+      "extension": ".zip",
+      "sha256": "84f44e6515384d76add5925d3b3f3319221b7126e8c771ca30c0e49277788941"
     }
   ]
 }
