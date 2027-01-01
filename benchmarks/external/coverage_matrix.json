@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "corpus_version": "0.1.0",
+  "minimum_categories": 20,
+  "categories": [
+    {"id": "SEC-01", "name": "Authentication security"},
+    {"id": "SEC-02", "name": "Authorization security"},
+    {"id": "SEC-03", "name": "Input validation"},
+    {"id": "SEC-04", "name": "Output encoding"},
+    {"id": "SEC-05", "name": "Session management"},
+    {"id": "SEC-06", "name": "Business-rule compliance"},
+    {"id": "SEC-07", "name": "Sensitive data protection"},
+    {"id": "SEC-08", "name": "Cryptographic correctness"},
+    {"id": "SEC-09", "name": "Randomness quality"},
+    {"id": "SEC-10", "name": "Memory safety"},
+    {"id": "SEC-11", "name": "Numeric correctness"},
+    {"id": "SEC-12", "name": "Resource management"},
+    {"id": "SEC-13", "name": "Concurrency safety"},
+    {"id": "SEC-14", "name": "Exception handling"},
+    {"id": "SEC-15", "name": "File-handling security"},
+    {"id": "SEC-16", "name": "Security configuration"},
+    {"id": "SEC-17", "name": "Logging and monitoring"},
+    {"id": "SEC-18", "name": "Dependency security"},
+    {"id": "SEC-19", "name": "Availability controls"},
+    {"id": "SEC-20", "name": "AI application security"}
+  ],
+  "validated_coverage": [],
+  "status": "pending_sample_validation"
+}
